@@ -93,14 +93,6 @@ nav:
               - 概览: database/mysql/high-availability/index.md
               - MySQL 主从复制: database/mysql/high-availability/master-slave-replication.md
               - MGR、InnoDB Cluster 与自动切换: database/mysql/high-availability/mgr-innodb-cluster.md
-  - 算法实现思路:
-      - 概览: algorithm/index.md
-      - 排序算法: algorithm/sorting-algorithms.md
-      - 分治思想: algorithm/divide-and-conquer.md
-      - 分布式: algorithm/distributed.md
-      - 反转链表: algorithm/reverse-linked-list.md
-      - 数组前 k 个高频元素: algorithm/top-k-frequent-elements.md
-      - LRU 缓存: algorithm/lru-cache.md
   - 编程语言与运行时:
       - 概览: programming/index.md
       - Java 核心机制:
@@ -209,3 +201,11 @@ nav:
       - 远程调用: microservices/remote-call.md
       - 服务发现与负载均衡: microservices/service-discovery.md
       - 熔断限流与降级: microservices/circuit-breaking.md
+  - 算法实现思路:
+      - 概览: algorithm/index.md
+      - 排序算法: algorithm/sorting-algorithms.md
+      - 分治思想: algorithm/divide-and-conquer.md
+      - 分布式: algorithm/distributed.md
+      - 反转链表: algorithm/reverse-linked-list.md
+      - 数组前 k 个高频元素: algorithm/top-k-frequent-elements.md
+      - LRU 缓存: algorithm/lru-cache.md
