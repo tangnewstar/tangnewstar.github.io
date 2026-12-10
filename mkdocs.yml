@@ -140,16 +140,22 @@ nav:
       - 协议栈:
           - 概览: network/protocol-stack/index.md
           - Network: network/protocol-stack/network.md
+          - TCP 连接状态与 TIME_WAIT: network/protocol-stack/tcp-connection-state.md
+          - UDP、IP、路由与 NAT: network/protocol-stack/udp-ip-nat.md
           - TCP 协议的粘包拆包: network/protocol-stack/tcp-sticky-package.md
           - Web Socket: network/protocol-stack/websocket.md
           - HTTP: network/protocol-stack/http.md
+          - TLS: network/protocol-stack/tls.md
+          - DNS: network/protocol-stack/dns.md
           - java.net package: network/protocol-stack/java-net-package.md
       - Web Server:
           - 概览: network/web-server/index.md
           - Servlet: network/web-server/servlet.md
           - Tomcat: network/web-server/tomcat.md
+          - Jetty、Undertow 与 Nginx: network/web-server/jetty-undertow-nginx.md
       - 服务通信框架:
           - 概览: network/service-framework/index.md
+          - gRPC 与 Thrift: network/service-framework/grpc-thrift.md
           - Netty:
               - 概览: network/service-framework/netty/index.md
               - 核心概念: network/service-framework/netty/core-concepts.md
